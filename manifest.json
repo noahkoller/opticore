@@ -1,0 +1,18 @@
+{
+  "name": "OptiCore",
+  "short_name": "OptiCore",
+  "description": "Persönliches Dashboard: Ziele, Notizen, Shortcuts und Reisekarte.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef4fb",
+  "theme_color": "#0a1628",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
